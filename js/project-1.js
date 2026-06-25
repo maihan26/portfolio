@@ -16,7 +16,7 @@ const projectData = {
     "Freshwater Conservation Canada (FCC) is restoring Elk Creek using nature-based approaches such as Beaver Dam Analogs (BDAs) and Post-Assisted Log Structures (PALS). This project evaluates whether these interventions are improving stream health and surrounding vegetation using GIS and remote sensing techniques.",
 
   approach:
-    "We combined drone imagery, satellite data (PlanetScope), and GIS analysis to measure changes in stream geometry and land cover before and after restoration. Key indicators include stream sinuosity, lateral connectivity, water feature types (pool, riffle, run), and vegetation change.<br><br><strong>Role:</strong> Geospatial analysis & visualization<br><strong>Timeframe:</strong> 2026<br><strong>Tools:</strong> ArcGIS Pro, Python, Remote Sensing, Spatial Analysis",
+    "We combined drone imagery, satellite data (PlanetScope), and GIS analysis to measure changes in stream geometry and land cover before and after restoration. Key indicators include stream sinuosity, lateral connectivity, water feature types (pool, riffle, run), and vegetation change.<br><br><strong>Role:</strong> Deep learning analysis (Water classification), poster (shared role), reporting (Needs analysis and Technical report)<br><strong>Timeframe:</strong> 2026<br><strong>Tools:</strong> ArcGIS Pro, Python, Remote Sensing, Spatial Analysis",
 
   results: [
     "Stream sinuosity increased significantly, indicating improved channel complexity",
@@ -41,13 +41,13 @@ const projectData = {
       title: "General Audience Poster",
       desc: "Simplified visualization focusing on key insights and storytelling for non-technical audiences.",
       image: "images/project-1-GA-thumb.png",
-      link: "images/FCC_ElkCreek_GA_poster.png",
+      link: "images/FCC_ElkCreek_GA_poster.jpg",
       type: "lightbox"
     },
     {
       title: "Story Map",
       desc: "Interactive narrative combining maps, visuals, and explanations of restoration impacts.",
-      link: "https://arcg.is/fbKSi3"
+      link: "https://arcg.is/1a0KGz2"
     }
   ],
 
