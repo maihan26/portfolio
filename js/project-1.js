@@ -41,7 +41,7 @@ const projectData = {
       title: "General Audience Poster",
       desc: "Simplified visualization focusing on key insights and storytelling for non-technical audiences.",
       image: "images/project-1-GA-thumb.png",
-      link: "images/FCC_ElkCreek_GA_poster.jpg",
+      link: "images/FCC_ElkCreek_GA_poster.png",
       type: "lightbox"
     },
     {
