@@ -5,11 +5,43 @@
 const DEFAULT_CENTER = [51.0447, -114.0719];
 const DEFAULT_ZOOM = 11;
 
-const map = L.map("map").setView(DEFAULT_CENTER, DEFAULT_ZOOM);
+const map = L.map("map", {
+  dragging: true,
+  touchZoom: true,
+  doubleClickZoom: true,
+  scrollWheelZoom: true,
+  zoomControl: true,
+  trackResize: true,
+  preferCanvas: true
+}).setView(DEFAULT_CENTER, DEFAULT_ZOOM);
+
+// Recalculate the map after iframe resizing, orientation changes or panel toggles.
+const panel = document.getElementById("panel");
+const panelToggle = document.getElementById("panelToggle");
+let resizeFrame;
+function refreshMapSize() {
+  cancelAnimationFrame(resizeFrame);
+  resizeFrame = requestAnimationFrame(() => map.invalidateSize({ pan: false, debounceMoveend: true }));
+}
+panelToggle.addEventListener("click", () => {
+  const expanded = panel.classList.toggle("is-open");
+  panelToggle.setAttribute("aria-expanded", String(expanded));
+  panelToggle.textContent = expanded ? "Hide controls" : "Controls";
+  refreshMapSize();
+});
+if (typeof ResizeObserver !== "undefined") {
+  const observer = new ResizeObserver(refreshMapSize);
+  observer.observe(document.getElementById("map"));
+}
+window.addEventListener("resize", refreshMapSize);
+window.addEventListener("orientationchange", refreshMapSize);
+window.addEventListener("pageshow", refreshMapSize);
+map.whenReady(refreshMapSize);
 
 // Add OpenStreetMap as the background basemap tile layer
-L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-  attribution: "&copy; OpenStreetMap contributors"
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+  maxZoom: 19
 }).addTo(map);
 
 // Reset View — listens for a click on the button in index.html
@@ -60,6 +92,7 @@ function buildPopup(title, props, fields) {
 // onEachFeature binds a popup to every park so clicking shows its attributes.
 async function loadParks() {
   const res = await fetch(PARKS_URL);
+  if (!res.ok) throw new Error(`Data request failed: ${res.status}`);
   const gj  = await res.json();
 
   const lyr = L.geoJSON(gj, {
@@ -81,8 +114,8 @@ async function loadParks() {
     }
   });
 
-  lyr.addTo(group);
   layerByName["parks"] = lyr;
+  if (document.getElementById("cb-parks").checked) lyr.addTo(group);
 }
 
 // ── 6. Load Trees ─────────────────────────────────────────
@@ -92,6 +125,7 @@ async function loadParks() {
 // onEachFeature binds a popup to every tree showing its species and condition.
 async function loadTrees() {
   const res = await fetch(TREES_URL);
+  if (!res.ok) throw new Error(`Data request failed: ${res.status}`);
   const gj  = await res.json();
 
   const lyr = L.geoJSON(gj, {
@@ -116,8 +150,8 @@ async function loadTrees() {
     }
   });
 
-  lyr.addTo(group);
   layerByName["trees"] = lyr;
+  if (document.getElementById("cb-trees").checked) lyr.addTo(group);
 
   // Count and return the number of tree features loaded
   let count = 0;

@@ -1,0 +1,27 @@
+/* Scoped to Project 1; existing shared styles remain intact. */
+#project-page .project-video-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  position: relative;
+  background: #000;
+}
+#project-page .project-video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  border: 0;
+  display: block;
+}
+#project-page .project-entry,
+#project-page .project-embed-section,
+#project-page .project-embed-card { min-width: 0; }
+#project-page .project-material-card a:focus-visible { outline: 2px solid var(--secondary); outline-offset: 3px; }
+@media (max-width: 760px) {
+  #project-page .project-materials-grid { grid-template-columns: minmax(0, 1fr); }
+  #project-page .project-story-grid { grid-template-columns: minmax(0, 1fr); }
+  #project-page .project-heading h2 { font-size: clamp(2rem, 8vw, 3.4rem); overflow-wrap: anywhere; }
+  #project-page .project-embed-section:not(.project-video-section) iframe { height: 65vh; min-height: 420px; max-width: 100%; }
+  #project-page .project-material-card, #project-page .project-story-media { min-width: 0; }
+}

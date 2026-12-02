@@ -29,10 +29,14 @@
 <div id="panel">
 
   <!-- Page title and data source info -->
-  <div>
-    <h1>Calgary Parks & Trees</h1>
-    <p>Data from Calgary Open Data Portal</p>
+  <div class="panel-heading">
+    <div>
+      <h1>Calgary Parks & Trees</h1>
+      <p>Data from Calgary Open Data Portal</p>
+    </div>
+    <button id="panelToggle" type="button" aria-controls="panelControls" aria-expanded="false">Controls</button>
   </div>
+  <div id="panelControls">
 
   <hr/>
 
@@ -72,7 +76,8 @@
 
   <!-- Status bar — updated dynamically by app.js to show loading
        progress and feature counts as data arrives from the API -->
-  <div id="status">Loading data…</div>
+  <div id="status" role="status" aria-live="polite">Loading data…</div>
+  </div>
 
 </div>
 
@@ -80,7 +85,7 @@
      The empty div that Leaflet targets to render the map into.
      Leaflet replaces the contents of this div with the map canvas.
      Its size is controlled by #map in styles.css (flex: 1). -->
-<div id="map"></div>
+<div id="map" aria-label="Interactive map of Calgary parks and trees"></div>
 
 <!-- ── JavaScript ────────────────────────────────────────────
      app.js is loaded at the bottom of <body> so the HTML elements

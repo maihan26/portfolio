@@ -156,3 +156,36 @@ hr {
   font-weight: bold;
   padding: 2px 0;
 }
+
+/* Responsive map layout — desktop sidebar stays unchanged. */
+html, body { width: 100%; height: 100%; overflow: hidden; }
+body { height: 100%; }
+#panel { flex: 0 0 260px; box-sizing: content-box; min-height: 0; }
+#panelControls { display: flex; flex-direction: column; gap: 16px; }
+#panelToggle { display: none; }
+#map { flex: 1 1 0; min-width: 0; min-height: 0; position: relative; touch-action: none; }
+.popup-table td, .popup-table th { overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  body { flex-direction: column; }
+  #panel {
+    flex: 0 0 auto; width: 100%; box-sizing: border-box;
+    padding: 10px 12px; gap: 8px; border-right: 0;
+    border-bottom: 1px solid #ccc; max-height: 48%; overflow-y: auto;
+  }
+  .panel-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  #panelToggle {
+    display: block; flex-shrink: 0; min-height: 44px; padding: 8px 12px;
+    font: inherit; font-size: .8rem; background: #fff;
+    border: 1px solid #ccc; border-radius: 4px; cursor: pointer;
+  }
+  #panelControls { display: none; gap: 8px; }
+  #panel.is-open #panelControls { display: flex; }
+  #panelControls hr { margin: 0; }
+  #resetBtn { min-height: 44px; }
+  .layer-row { min-height: 36px; margin: 0; }
+  .layer-row input { width: 20px; height: 20px; flex-shrink: 0; }
+  .layer-row label { flex: 1; padding: 8px 0; cursor: pointer; }
+  #map { width: 100%; }
+  .leaflet-touch .leaflet-bar a { width: 40px; height: 40px; line-height: 40px; }
+  .leaflet-popup-content { max-width: max(120px, calc(100vw - 90px)); }
+}

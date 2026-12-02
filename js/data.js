@@ -33,7 +33,7 @@ const siteData = {
     title: "Remote sensing and GIS for social impact",
     image: "images/about-portrait.jpg",
     imageAlt: "Han Nguyen portfolio image",
-    text: "I work at the intersection of geospatial analysis, sustainability, and storytelling. My goal is to turn spatial data into insight that supports conservation, climate action, and better decisions.",
+    text: "My goal is to support environmental stewardship, risk mitigation, and program monitoring and evaluation. I build reliable spatial workflows, geodatabases, and remote sensing analyses to inform responsible nature resource management.",
     highlights: [
       "GIS, remote sensing, and data visualization",
       "Research with social and environmental purpose",

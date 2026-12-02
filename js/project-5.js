@@ -27,7 +27,7 @@ const projectData = {
   embed: {
     enabled: true,
     title: "Interactive map",
-    description: "Explore the interactive Folium map directly on this page.",
+    description: "Explore the map using drag or pinch to zoom, or the +/− controls. On a small screen, open the layer menu or legend as needed.",
     src: "project-5/calgary_grocery_transit_500m_map.html"
   },
 

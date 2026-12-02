@@ -22,6 +22,13 @@ const resumeData = {
       sectionTitle: "Awards & Recognitions",
       items: [
         {
+          title: "2026 Esri Canada GIS Scholarship",
+          org: "Esri Canada",
+          orgUrl: "https://scholars.esri.ca/students/",
+          period: "2026",
+          text: ""
+        },
+        {
           title: "CIRCO methodology trainer",
           org: "CIRCO Hub Vietnam",
           orgUrl: "https://yunuseh.vn/solutions/circo-hub-vietnam/",
@@ -145,7 +152,7 @@ const resumeData = {
           orgUrl: "https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/ScienceTechnology/Departments/MathematicsComputing/Majors/Spatial-Data-Science/index.htm",
           year: "2026",
           location: "Calgary, Canada",
-          note: ""
+          note: "- President's Honour Roll (2025/2026 academic year).<br>- Dean's Honour Roll (All semesters),<br>- TECTERRA Spatial Data Science Certificate Award"
         },
         {
           title: "Data Management and Analytics Post-Graduate Certificate",
@@ -176,6 +183,13 @@ const resumeData = {
     {
       sectionTitle: "Experience",
       items: [
+        {
+          title: "Spatial Data Analyst",
+          org: "IO Aerospace",
+          orgUrl: "",
+          period: "2026 – now",
+          text: ""
+        },
         {
           title: "Senior Analyst",
           org: "MicroSave Consulting",
@@ -231,15 +245,15 @@ const resumeData = {
   text: ""
 },
 {
-  title: "Volunteer Data Analyst - National Mental Health Datathon",
-  org: "Data for Good YYC",
-  year: "2025",
-  location: "Calgary, Canada",
-  text: ""
-},
-{
   title: "Coach – In The Lead Program",
   org: "Calgary Youth Justice Society",
+  year: "2025-now",
+  location: "Calgary, Canada",
+  text: "Being a coach in Winter semester 2025 and Fall semester 2026"
+},
+{
+  title: "Volunteer Data Analyst - National Mental Health Datathon",
+  org: "Data for Good YYC",
   year: "2025",
   location: "Calgary, Canada",
   text: ""

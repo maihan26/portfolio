@@ -11,6 +11,20 @@
   <link rel="stylesheet" href="css/normalize.css" />
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/project-page.css" />
+  <style>
+    /* Project 5 only: keep the desktop layout; give touch users room to navigate. */
+    #project-page .project-entry,
+    #project-page .project-embed-section,
+    #project-page .project-embed-card { min-width: 0; }
+    #project-page .project-embed-card iframe { width: 100%; max-width: 100%; }
+    @media (max-width: 760px) {
+      #project-page .project-embed-card iframe {
+        height: 520px;
+        height: clamp(460px, 72svh, 640px);
+        min-height: 460px;
+      }
+    }
+  </style>
 </head>
 <body>
   <header id="top">

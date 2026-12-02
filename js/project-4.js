@@ -74,9 +74,10 @@ function renderEmbedSection() {
       </div>
 
       <div class="project-embed-card">
-        <iframe src="${projectData.embed.src}" title="${projectData.embed.title}" loading="lazy"></iframe>
+        <iframe src="${projectData.embed.src}" title="${projectData.embed.title}" loading="lazy" allowfullscreen></iframe>
         <div class="project-embed-body">
           <p>${projectData.embed.description || ""}</p>
+          <a href="${projectData.embed.src}" class="text-link" target="_blank" rel="noopener noreferrer">Open full-screen map →</a>
         </div>
       </div>
     </section>

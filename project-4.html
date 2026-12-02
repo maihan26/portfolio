@@ -11,6 +11,23 @@
   <link rel="stylesheet" href="css/normalize.css" />
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/project-page.css" />
+  <style>
+    /* Project 4 only: keep the map usable at narrow widths. */
+    #project-page .project-entry,
+    #project-page .project-embed-section,
+    #project-page .project-embed-card { min-width: 0; }
+    #project-page .project-embed-card iframe {
+      width: 100%; height: 560px; min-height: 560px; border: 0; display: block;
+    }
+    @media (max-width: 760px) {
+      #project-page .project-entry { grid-template-columns: minmax(0, 1fr); }
+      #project-page .project-embed-card iframe {
+        height: 520px; min-height: 520px;
+        height: clamp(460px, 72svh, 620px);
+        min-height: 460px;
+      }
+    }
+  </style>
 </head>
 <body>
   <header id="top">

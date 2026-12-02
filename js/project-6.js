@@ -13,17 +13,17 @@ const projectData = {
   },
 
   intro:
-    "This individual project examines how Calgary expanded between 2000 and 2025 using multi-temporal Landsat imagery and a StoryMap format. The analysis focuses on visible urban growth patterns, especially the emergence and completion of the Calgary Ring Road, and translates satellite-based observations into an accessible spatial narrative. The goal was not only to process imagery, but also to communicate urban change clearly through interactive storytelling.",
+    "This individual project examines how Calgary expanded between 2000 and 2025 using multi-temporal Landsat imagery and a StoryMap format.<br><br>The analysis focuses on visible urban growth patterns, especially the emergence and completion of the Calgary Ring Road, and translates satellite-based observations into an accessible spatial narrative.<br><br>The goal was to communicate urban change through satellite imagery and interactive storytelling.",
 
   approach:
-    "The workflow began with acquiring Calgary’s city boundary from Open Calgary and using it as the area of interest in Google Earth Engine. Landsat 5, 7, and 8 surface reflectance collections were selected for 2000, 2005, 2010, 2015, 2020, and 2025, then filtered by date and cloud cover, scaled, masked for clouds/shadows/snow, clipped to the study area, and composited into annual summer images. The visual analysis compared imagery across years and linked observed expansion patterns to known infrastructure milestones, especially the progressive development of Highway 201 / Stoney Trail. The outputs were then organized into a StoryMap to combine maps, interpretation, and narrative in one artifact.",
+    "The workflow began with acquiring Calgary’s city boundary from Calgary Open Data and using it as the area of interest in Google Earth Engine.<br><br>Landsat 5, 7, and 8 surface reflectance collections were selected for 2000, 2005, 2010, 2015, 2020, and 2025, then filtered by date and cloud cover, scaled, masked for clouds/shadows/snow, clipped to the study area, and composited into annual summer images.<br><br>The visual analysis compared imagery across years and linked observed expansion patterns to known infrastructure milestones, especially the progressive development of Highway 201 / Stoney Trail. <br><br> The outputs were then organized into a StoryMap to combine maps, interpretation, and narrative.",
 
   results: [
     "Built a multi-year Landsat workflow in Google Earth Engine for Calgary between 2000 and 2025",
     "Documented visible urban and infrastructure expansion through image comparison and interpretation",
     "Tracked the staged emergence of Calgary Ring Road across different quadrants of the city",
     "Connected remotely sensed change with real-world development timelines and urban growth context",
-    "Translated the analysis into an interactive StoryMap for broader communication"
+    "Translated the analysis into an interactive StoryMap for communication"
   ],
 
   embed: {
